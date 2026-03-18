@@ -1,0 +1,26 @@
+.DS_Store
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Common secrets / local overrides
+.env
+.env.*
+*.secret
+*.key
+*.pem
+secrets/
+
+# VCS
+.git/
+quickshell/ii/
+illogical-impulse/
+docs/
+scripts/
+__pycache__/
+quickshell/caelestia/build/
+quickshell/caelestia/.vscode/
+quickshell/caelestia/.github/
+quickshell/caelestia/.envrc
